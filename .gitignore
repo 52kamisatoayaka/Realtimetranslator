@@ -1,0 +1,27 @@
+﻿# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build outputs and packaged runtime files
+build_dist/
+build_work/
+_internal/
+*.exe
+
+# Runtime data
+logs/
+exports/
+
+# Local model weights (too large for normal GitHub uploads)
+models/
+
+# Local configuration and secrets
+config/settings.json
+
+# IDE and OS files
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
